@@ -1,0 +1,52 @@
+# ==========================================
+# Rust / Cargo Compiled Artifacts & Cache
+# ==========================================
+# Contains all build outputs, compiled proto code, and binaries
+/target/
+
+# ==========================================
+# gRPC / Protocol Buffers Generated Files
+# ==========================================
+# Only uncomment the following line if your build script (build.rs)
+# outputs generated .rs files directly into your src/ directory
+# instead of the standard OUT_DIR (target/).
+# src/generated/
+
+# If you use buf.build for Protobuf linting/breaking change detection
+.buf/
+
+# ==========================================
+# Cargo Lock File
+# ==========================================
+# Remove the block below if you are building an executable/binary application.
+# Keep the block below if you are building a shared library.
+# Cargo.lock
+
+# ==========================================
+# Backup and Temporary Files
+# ==========================================
+**/*.rs.bk
+*.log
+*.tmp
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+# Ignore local environment files holding sensitive connection strings/keys
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# IDEs and Code Editors
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# IntelliJ / JetBrains / RustRover
+.idea/
+*.iml
+
+.DS_Store

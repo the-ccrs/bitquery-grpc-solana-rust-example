@@ -1,0 +1,15 @@
+[package]
+name = "bitquery_grpc_solana_rust_example"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+chrono = "0.4"
+futures-util = "0.3"
+prost = "0.13"
+tokio = { version = "1", features = ["full"] }
+tonic = { version = "0.13", features = ["transport", "tls-ring", "tls-native-roots"] }
+
+[build-dependencies]
+tonic-build = "0.13"
